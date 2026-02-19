@@ -1,0 +1,7 @@
+# IDE and local Kubernetes artifacts
+.idea/
+.vscode/
+
+# macOS/Windows noise
+.DS_Store
+Thumbs.db
